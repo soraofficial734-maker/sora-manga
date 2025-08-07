@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gothic Manga Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #111;
+      color: #eee;
+      font-family: 'UnifrakturCook', cursive;
+      background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    }
+
+    header {
+      background-color: #222;
+      text-align: center;
+      padding: 2rem 1rem;
+      border-bottom: 2px solid #444;
+    }
+
+    header h1 {
+      font-family: 'Cinzel Decorative', cursive;
+      font-size: 3rem;
+      color: #a00;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 1rem 0;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border: 2px solid #444;
+      box-shadow: 0 0 10px #000;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+      border-top: 2px solid #444;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Crimson Ink</h1>
+    <nav>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="portfolio">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <img src="art1.jpg" alt="Manga Panel 1">
+        <img src="art2.jpg" alt="Manga Panel 2">
+        <img src="art3.jpg" alt="Manga Panel 3">
+        <img src="art4.jpg" alt="Manga Panel 4">
+      </div>
+    </section>
+
+    <section id="about" style="margin-top: 3rem;">
+      <h2>About the Artist</h2>
+      <p>
+        Born from the shadows of ink and paper, I craft tales of angels, daemons, and forgotten realms.
+        Influenced by gothic architecture and early 2000s manga, my work bridges beauty and bleakness.
+      </p>
+    </section>
+
+    <section id="contact" style="margin-top: 3rem;">
+      <h2>Contact</h2>
+      <p>Email: crimson.artist@example.com</p>
+      <p>Instagram: @crimson_ink_art</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Crimson Ink. All rights reserved.
+  </footer>
+</body>
+</html>
